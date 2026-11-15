@@ -8,7 +8,7 @@ redirect_from:
 ---
 Hi! I’m a final-year PhD student at the London School of Geometry and Number Theory, where I work in birational geometry under the supervision of Professor Calum Spicer (KCL) and Professor Paolo Cascini (Imperial). My research focuses on birational geometry and the Minimal Model Program, with a particular interest in applying geometric techniques to the study of differential equations on algebraic varieties, known formally as foliations. Beyond pure mathematics, I am also interested in the emerging area of AI for mathematics and formalizing mathematics.
 
-Cuurently I am on the job market!
+Curently I am on the job market!
 
 Here is a copy of my [CV](\files\cv_roktim_updated.pdf).
 
